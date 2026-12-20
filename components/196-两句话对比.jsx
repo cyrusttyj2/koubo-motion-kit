@@ -1,3 +1,4 @@
+// 口播动效库 · 开源精选 · 授权见本仓库 LICENSE：可免费用于自己的视频（含商用），禁止转售、再打包分发组件本身、禁止用于训练 AI 或批量复刻 · https://github.com/cyrusttyj2/koubo-motion-kit
 // 两句话对比：上一行是「笼统的话」，badAt 秒被划线变灰并打上 SVG 叉；goodAt 秒下一行「具体的话」带 SVG 勾亮起。
 // reads：①这句不行 ②这句才行。分屏内容卡片 960×584。
 const Component = ({ item }) => {

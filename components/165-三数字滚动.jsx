@@ -1,3 +1,4 @@
+// 口播动效库 · 开源精选 · 授权见本仓库 LICENSE：可免费用于自己的视频（含商用），禁止转售、再打包分发组件本身、禁止用于训练 AI 或批量复刻 · https://github.com/cyrusttyj2/koubo-motion-kit
 // 三数字滚动：N 个大号数字按给定秒数依次从 0 滚到真实值（小数位保留），各自带单位；最后一行参照物升起。
 // reads：每个数字一个 read；参照物一个 read。分屏内容卡片 960×584。
 const Component = ({ item }) => {

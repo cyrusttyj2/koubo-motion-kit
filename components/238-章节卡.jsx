@@ -1,3 +1,4 @@
+// 口播动效库 · 开源精选 · 授权见本仓库 LICENSE：可免费用于自己的视频（含商用），禁止转售、再打包分发组件本身、禁止用于训练 AI 或批量复刻 · https://github.com/cyrusttyj2/koubo-motion-kit
 
 const __useVC30 = () => { const c = useVideoConfig(); const { fps } = c; return { ...c, fps: 30, durationInFrames: c.durationInFrames * 30 / fps }; };
 const __useF30 = () => { const { fps } = useVideoConfig(); return useCurrentFrame() * 30 / fps; };
