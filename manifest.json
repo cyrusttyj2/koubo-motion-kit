@@ -1,0 +1,2451 @@
+{
+ "product": "口播动效库 · 开源精选",
+ "version": "open-2026.12.20",
+ "count": 25,
+ "full_version": {
+  "count": 244,
+  "url": "https://owngame.org/motion/"
+ },
+ "components": [
+  {
+   "no": 15,
+   "name": "开场计时尺",
+   "template": "动效库 · 开场计时尺",
+   "file": "components/015-开场计时尺.jsx",
+   "category": "开场钩子",
+   "orientation": "竖屏视频用的贴片 1080×360（不是整屏）",
+   "width": 1080,
+   "height": 360,
+   "durationSeconds": 4.5,
+   "durationMicroseconds": 4500000,
+   "folder": "Assets/口播动效库-开源精选/开场钩子",
+   "when": "开场数字钩子：计时器从 0 跑到 H:MM，刻度尺同步填满，右侧一句注释",
+   "notWhen": "不是开场数字钩子的场景；没有「用了多久」这类时长数字",
+   "exampleLine": "我用它，一天多花了八个小时。",
+   "properties": [
+    {
+     "key": "hours",
+     "label": "小时",
+     "defaultValue": 5,
+     "min": 0,
+     "max": 24,
+     "step": 1,
+     "type": "number"
+    },
+    {
+     "key": "minutes",
+     "label": "分钟",
+     "defaultValue": 10,
+     "min": 0,
+     "max": 59,
+     "step": 1,
+     "type": "number"
+    },
+    {
+     "key": "landSec",
+     "label": "落定秒",
+     "defaultValue": 1.4,
+     "min": 0.4,
+     "max": 5,
+     "step": 0.1,
+     "type": "number"
+    },
+    {
+     "key": "kicker",
+     "label": "小标",
+     "defaultValue": "01 · 跟 Claude 连续对话",
+     "type": "text"
+    },
+    {
+     "key": "sideNote",
+     "label": "右侧注",
+     "defaultValue": "0 次起身",
+     "type": "text"
+    },
+    {
+     "key": "sideSub",
+     "label": "右侧小字",
+     "defaultValue": "SIT · NO BREAK",
+     "type": "text"
+    },
+    {
+     "key": "ink",
+     "label": "墨色",
+     "defaultValue": "#1A1814",
+     "type": "color"
+    },
+    {
+     "key": "accent",
+     "label": "强调色",
+     "defaultValue": "#D97757",
+     "type": "color"
+    },
+    {
+     "key": "numFont",
+     "label": "数字字体",
+     "defaultValue": "Archivo Black",
+     "type": "font"
+    },
+    {
+     "key": "cjkFont",
+     "label": "中文字体",
+     "defaultValue": "Noto Sans SC",
+     "type": "font"
+    },
+    {
+     "key": "monoFont",
+     "label": "等宽字体",
+     "defaultValue": "JetBrains Mono",
+     "type": "font"
+    },
+    {
+     "key": "unitMajor",
+     "label": "大单位",
+     "defaultValue": "小时",
+     "type": "text"
+    },
+    {
+     "key": "unitMinor",
+     "label": "小单位",
+     "defaultValue": "分",
+     "type": "text"
+    },
+    {
+     "key": "tickSuffix",
+     "label": "刻度后缀",
+     "defaultValue": "h",
+     "type": "text"
+    }
+   ]
+  },
+  {
+   "no": 18,
+   "name": "词槽轮换",
+   "template": "动效库 · 词槽轮换",
+   "file": "components/018-词槽轮换.jsx",
+   "category": "开场钩子",
+   "orientation": "竖屏视频用的贴片 1040×170（不是整屏）",
+   "width": 1040,
+   "height": 170,
+   "durationSeconds": 9.0,
+   "durationMicroseconds": 9000000,
+   "folder": "Assets/口播动效库-开源精选/开场钩子",
+   "when": "开场「我用它做了 A / B / C」：句干固定，墨色胶囊槽按 times 滚入新词",
+   "notWhen": "要换的词不是并列同类；超过 4 个词",
+   "exampleLine": "我用它，做了网页，做了插件，还做了一整个工具。",
+   "properties": [
+    {
+     "key": "stem",
+     "label": "句干",
+     "defaultValue": "这半年用 agent 做了 4 个",
+     "type": "text"
+    },
+    {
+     "key": "words",
+     "label": "轮换词（| 分隔）",
+     "defaultValue": "企业端 Agent|C 端产品|AI 剪辑产品",
+     "type": "text"
+    },
+    {
+     "key": "times",
+     "label": "换词帧（| 分隔，相对片段起点）",
+     "defaultValue": "3|37|60",
+     "type": "text"
+    },
+    {
+     "key": "fontSize",
+     "label": "句干字号",
+     "defaultValue": 54,
+     "max": 90,
+     "min": 30,
+     "step": 1,
+     "type": "number"
+    },
+    {
+     "key": "ink",
+     "label": "墨色",
+     "defaultValue": "#1A1814",
+     "type": "color"
+    },
+    {
+     "key": "cardColor",
+     "label": "底板色",
+     "defaultValue": "#FFFDF8",
+     "type": "color"
+    },
+    {
+     "key": "accentColor",
+     "label": "强调色",
+     "defaultValue": "#D97757",
+     "type": "color"
+    },
+    {
+     "key": "cjkFont",
+     "label": "中文字体",
+     "defaultValue": "Noto Sans SC",
+     "type": "font"
+    }
+   ]
+  },
+  {
+   "no": 23,
+   "name": "图层拆开",
+   "template": "动效库 · 图层拆开",
+   "file": "components/023-图层拆开.jsx",
+   "category": "引出概念",
+   "orientation": "横屏 16:9",
+   "width": 3840,
+   "height": 2160,
+   "durationSeconds": 6.0,
+   "durationMicroseconds": 6000000,
+   "folder": "Assets/口播动效库-开源精选/引出概念",
+   "when": "讲一个东西分几层，一层层拉开点名。只改文字就能用",
+   "notWhen": "层超过 5 层；各项不是上下关系",
+   "exampleLine": "AI 干活分三层",
+   "properties": [
+    {
+     "key": "layers",
+     "label": "层名，| 分隔，2–4 层，从最上面一层往下写",
+     "defaultValue": "字幕|动画|口播画面|背景音乐",
+     "type": "text"
+    },
+    {
+     "key": "title",
+     "label": "左上角一句（空 = 不要）",
+     "defaultValue": "一条视频有 *4 层*",
+     "type": "text"
+    },
+    {
+     "key": "hl",
+     "label": "讲到哪一层点亮哪一层（关掉就都用墨色）",
+     "defaultValue": true,
+     "type": "boolean"
+    },
+    {
+     "key": "times",
+     "label": "拆开的时刻 + 每层名字出来的时刻（秒；空 = 自动）",
+     "defaultValue": "",
+     "type": "text"
+    },
+    {
+     "key": "img1",
+     "label": "图 1（不填用占位图）",
+     "defaultValue": "",
+     "type": "image"
+    },
+    {
+     "key": "img2",
+     "label": "图 2（不填用占位图）",
+     "defaultValue": "",
+     "type": "image"
+    },
+    {
+     "key": "img3",
+     "label": "图 3（不填用占位图）",
+     "defaultValue": "",
+     "type": "image"
+    },
+    {
+     "key": "img4",
+     "label": "图 4（不填用占位图）",
+     "defaultValue": "",
+     "type": "image"
+    },
+    {
+     "key": "bg",
+     "label": "底：paper 纸色 / none 透明",
+     "defaultValue": "paper",
+     "type": "text"
+    },
+    {
+     "key": "accent",
+     "label": "强调色",
+     "defaultValue": "#D97757",
+     "type": "color"
+    },
+    {
+     "key": "zoom",
+     "label": "整体缩放",
+     "defaultValue": 1,
+     "type": "number"
+    },
+    {
+     "key": "dx",
+     "label": "左右挪（px）",
+     "defaultValue": 0,
+     "type": "number"
+    },
+    {
+     "key": "dy",
+     "label": "上下挪（px）",
+     "defaultValue": 0,
+     "type": "number"
+    },
+    {
+     "key": "fontBody",
+     "label": "正文字体",
+     "defaultValue": "Noto Sans SC",
+     "type": "font"
+    },
+    {
+     "key": "preloadFont2",
+     "label": "衬线字体",
+     "type": "font",
+     "defaultValue": "Noto Serif SC"
+    },
+    {
+     "key": "preloadFont3",
+     "label": "等宽字体",
+     "type": "font",
+     "defaultValue": "JetBrains Mono"
+    }
+   ]
+  },
+  {
+   "no": 24,
+   "name": "填空候选",
+   "template": "动效库 · 填空候选",
+   "file": "components/024-填空候选.jsx",
+   "category": "引出概念",
+   "orientation": "横屏 16:9",
+   "width": 3840,
+   "height": 2160,
+   "durationSeconds": 6.0,
+   "durationMicroseconds": 6000000,
+   "folder": "Assets/口播动效库-开源精选/引出概念",
+   "when": "一句话留一个空，几个候选试着填，落到答案。只改文字就能用",
+   "notWhen": "候选超过 4 个",
+   "exampleLine": "新手最该买的不是设备",
+   "properties": [
+    {
+     "key": "line",
+     "label": "句子，空格用 ___ 表示",
+     "defaultValue": "做视频最难的是 ___",
+     "type": "text"
+    },
+    {
+     "key": "options",
+     "label": "候选，| 分隔，2–5 个",
+     "defaultValue": "剪辑|设备|坚持|开口说话",
+     "type": "text"
+    },
+    {
+     "key": "answer",
+     "label": "答案是第几个",
+     "defaultValue": 4,
+     "type": "number"
+    },
+    {
+     "key": "times",
+     "label": "每个候选试的时刻 + 答案落定的时刻（秒；空 = 自动）",
+     "defaultValue": "",
+     "type": "text"
+    },
+    {
+     "key": "bg",
+     "label": "底：paper 纸色 / none 透明",
+     "defaultValue": "paper",
+     "type": "text"
+    },
+    {
+     "key": "accent",
+     "label": "强调色",
+     "defaultValue": "#D97757",
+     "type": "color"
+    },
+    {
+     "key": "zoom",
+     "label": "整体缩放",
+     "defaultValue": 1,
+     "type": "number"
+    },
+    {
+     "key": "dx",
+     "label": "左右挪（px）",
+     "defaultValue": 0,
+     "type": "number"
+    },
+    {
+     "key": "dy",
+     "label": "上下挪（px）",
+     "defaultValue": 0,
+     "type": "number"
+    },
+    {
+     "key": "fontBody",
+     "label": "正文字体",
+     "defaultValue": "Noto Sans SC",
+     "type": "font"
+    },
+    {
+     "key": "preloadFont2",
+     "label": "衬线字体",
+     "type": "font",
+     "defaultValue": "Noto Serif SC"
+    },
+    {
+     "key": "preloadFont3",
+     "label": "等宽字体",
+     "type": "font",
+     "defaultValue": "JetBrains Mono"
+    }
+   ]
+  },
+  {
+   "no": 43,
+   "name": "命令面板",
+   "template": "动效库 · 命令面板",
+   "file": "components/043-命令面板.jsx",
+   "category": "演示操作",
+   "orientation": "横屏 16:9",
+   "width": 3840,
+   "height": 2160,
+   "durationSeconds": 5.5,
+   "durationMicroseconds": 5500000,
+   "folder": "Assets/口播动效库-开源精选/演示操作",
+   "when": "讲一个命令 / 快捷功能：输入、选中、出结果。只改文字就能用",
+   "notWhen": "真软件界面录屏更直接时",
+   "exampleLine": "输入斜杠，选第一个",
+   "properties": [
+    {
+     "key": "query",
+     "label": "打进去的字",
+     "defaultValue": "/剪",
+     "type": "text"
+    },
+    {
+     "key": "items",
+     "label": "列表，| 分隔，3–5 项；「名字：说明」",
+     "defaultValue": "写脚本：按大纲出口播稿|剪口播：删停顿、删重录|剪竖版：横屏改 9:16|出封面：一次一张",
+     "type": "text"
+    },
+    {
+     "key": "pick",
+     "label": "选中第几项",
+     "defaultValue": 2,
+     "type": "number"
+    },
+    {
+     "key": "done",
+     "label": "回车之后那句",
+     "defaultValue": "口播剪好了",
+     "type": "text"
+    },
+    {
+     "key": "times",
+     "label": "打完字 / 选中 / 回车 的时刻（秒；空 = 自动）",
+     "defaultValue": "",
+     "type": "text"
+    },
+    {
+     "key": "bg",
+     "label": "底：paper 纸色 / none 透明",
+     "defaultValue": "paper",
+     "type": "text"
+    },
+    {
+     "key": "accent",
+     "label": "强调色",
+     "defaultValue": "#D97757",
+     "type": "color"
+    },
+    {
+     "key": "zoom",
+     "label": "整体缩放",
+     "defaultValue": 1,
+     "type": "number"
+    },
+    {
+     "key": "dx",
+     "label": "左右挪（px）",
+     "defaultValue": 0,
+     "type": "number"
+    },
+    {
+     "key": "dy",
+     "label": "上下挪（px）",
+     "defaultValue": 0,
+     "type": "number"
+    },
+    {
+     "key": "fontBody",
+     "label": "正文字体",
+     "defaultValue": "Noto Sans SC",
+     "type": "font"
+    },
+    {
+     "key": "preloadFont2",
+     "label": "衬线字体",
+     "type": "font",
+     "defaultValue": "Noto Serif SC"
+    },
+    {
+     "key": "preloadFont3",
+     "label": "等宽字体",
+     "type": "font",
+     "defaultValue": "JetBrains Mono"
+    }
+   ]
+  },
+  {
+   "no": 58,
+   "name": "选中改句",
+   "template": "动效库 · 选中改句",
+   "file": "components/058-选中改句.jsx",
+   "category": "演示操作",
+   "orientation": "横屏 16:9",
+   "width": 3840,
+   "height": 2160,
+   "durationSeconds": 5.0,
+   "durationMicroseconds": 5000000,
+   "folder": "Assets/口播动效库-开源精选/演示操作",
+   "when": "划一句话，点一下，改成另一句。只改文字就能用",
+   "notWhen": "改动很长（用前后对比）",
+   "exampleLine": "划一下，让它说人话",
+   "properties": [
+    {
+     "key": "before",
+     "label": "改之前",
+     "defaultValue": "本产品功能强大，值得拥有",
+     "type": "text"
+    },
+    {
+     "key": "after",
+     "label": "改之后，*词* 变橙",
+     "defaultValue": "我用它一周，*省了两天*",
+     "type": "text"
+    },
+    {
+     "key": "tools",
+     "label": "工具条上的按钮，| 分隔，2–4 个",
+     "defaultValue": "改短|说人话|换个开头",
+     "type": "text"
+    },
+    {
+     "key": "pick",
+     "label": "点第几个按钮",
+     "defaultValue": 2,
+     "type": "number"
+    },
+    {
+     "key": "note",
+     "label": "改完下面一句（空 = 不要）",
+     "defaultValue": "",
+     "type": "text"
+    },
+    {
+     "key": "times",
+     "label": "选中 / 点按钮 / 改完 的时刻（秒；空 = 自动）",
+     "defaultValue": "",
+     "type": "text"
+    },
+    {
+     "key": "bg",
+     "label": "底：paper 纸色 / none 透明",
+     "defaultValue": "paper",
+     "type": "text"
+    },
+    {
+     "key": "accent",
+     "label": "强调色",
+     "defaultValue": "#D97757",
+     "type": "color"
+    },
+    {
+     "key": "zoom",
+     "label": "整体缩放",
+     "defaultValue": 1,
+     "type": "number"
+    },
+    {
+     "key": "dx",
+     "label": "左右挪（px）",
+     "defaultValue": 0,
+     "type": "number"
+    },
+    {
+     "key": "dy",
+     "label": "上下挪（px）",
+     "defaultValue": 0,
+     "type": "number"
+    },
+    {
+     "key": "fontBody",
+     "label": "正文字体",
+     "defaultValue": "Noto Sans SC",
+     "type": "font"
+    },
+    {
+     "key": "preloadFont2",
+     "label": "衬线字体",
+     "type": "font",
+     "defaultValue": "Noto Serif SC"
+    },
+    {
+     "key": "preloadFont3",
+     "label": "等宽字体",
+     "type": "font",
+     "defaultValue": "JetBrains Mono"
+    }
+   ]
+  },
+  {
+   "no": 65,
+   "name": "提问输入框",
+   "template": "动效库 · 提问输入框",
+   "file": "components/065-提问输入框.jsx",
+   "category": "演示操作",
+   "orientation": "竖屏视频用的贴片 1080×400（不是整屏）",
+   "width": 1080,
+   "height": 400,
+   "durationSeconds": 4.5,
+   "durationMicroseconds": 4500000,
+   "folder": "Assets/口播动效库-开源精选/演示操作",
+   "when": "「我对 AI 说」且没有真实录屏时用，卡片升入，逐字打字，发送键由橙变墨",
+   "notWhen": "有真实录屏时优先用录屏；证据类不用",
+   "exampleLine": "我对它说：帮我把这个页面做成深色模式。",
+   "properties": [
+    {
+     "key": "text",
+     "label": "问题",
+     "defaultValue": "把这段口播剪好，按分镜放 B-roll",
+     "type": "text"
+    },
+    {
+     "key": "model",
+     "label": "模型标签",
+     "defaultValue": "Claude Code",
+     "type": "text"
+    },
+    {
+     "key": "cps",
+     "label": "打字速度（字/秒）",
+     "defaultValue": 11,
+     "min": 2,
+     "max": 30,
+     "step": 1,
+     "type": "number"
+    },
+    {
+     "key": "fontSize",
+     "label": "字号",
+     "defaultValue": 52,
+     "min": 32,
+     "max": 72,
+     "step": 2,
+     "type": "number"
+    },
+    {
+     "key": "ink",
+     "label": "墨色",
+     "defaultValue": "#1A1814",
+     "type": "color"
+    },
+    {
+     "key": "accentColor",
+     "label": "强调色",
+     "defaultValue": "#D97757",
+     "type": "color"
+    },
+    {
+     "key": "cardBg",
+     "label": "卡片底色",
+     "defaultValue": "#FFFDF8",
+     "type": "color"
+    },
+    {
+     "key": "cjkFont",
+     "label": "中文字体",
+     "defaultValue": "Noto Sans SC",
+     "type": "font"
+    },
+    {
+     "key": "monoFont",
+     "label": "等宽字体",
+     "defaultValue": "JetBrains Mono",
+     "type": "font"
+    }
+   ]
+  },
+  {
+   "no": 92,
+   "name": "画路线",
+   "template": "动效库 · 画路线",
+   "file": "components/092-画路线.jsx",
+   "category": "流程因果",
+   "orientation": "横屏 16:9",
+   "width": 3840,
+   "height": 2160,
+   "durationSeconds": 8.0,
+   "durationMicroseconds": 8000000,
+   "folder": "Assets/口播动效库-开源精选/流程因果",
+   "when": "讲经历 / 时间线，走一站立一张便签，最后拉远看全程。只改文字就能用",
+   "notWhen": "没有先后顺序；超过 5 站",
+   "exampleLine": "一月开始拍，十二月一万粉",
+   "properties": [
+    {
+     "key": "stops",
+     "label": "每站，| 分隔，3–5 个；「时间：发生了什么」",
+     "defaultValue": "1 月：开始拍|3 月：没人看|6 月：换了选题|9 月：第一条爆|12 月：一万粉",
+     "type": "text"
+    },
+    {
+     "key": "title",
+     "label": "拉远之后的一句（空 = 不要）",
+     "defaultValue": "*一年*，就这五步",
+     "type": "text"
+    },
+    {
+     "key": "times",
+     "label": "到每一站的时刻（秒；空 = 自动）",
+     "defaultValue": "",
+     "type": "text"
+    },
+    {
+     "key": "bg",
+     "label": "底：paper 纸色 / none 透明",
+     "defaultValue": "paper",
+     "type": "text"
+    },
+    {
+     "key": "accent",
+     "label": "强调色",
+     "defaultValue": "#D97757",
+     "type": "color"
+    },
+    {
+     "key": "zoom",
+     "label": "整体缩放",
+     "defaultValue": 1,
+     "type": "number"
+    },
+    {
+     "key": "dx",
+     "label": "左右挪（px）",
+     "defaultValue": 0,
+     "type": "number"
+    },
+    {
+     "key": "dy",
+     "label": "上下挪（px）",
+     "defaultValue": 0,
+     "type": "number"
+    },
+    {
+     "key": "fontBody",
+     "label": "正文字体",
+     "defaultValue": "Noto Sans SC",
+     "type": "font"
+    },
+    {
+     "key": "preloadFont2",
+     "label": "衬线字体",
+     "type": "font",
+     "defaultValue": "Noto Serif SC"
+    },
+    {
+     "key": "preloadFont3",
+     "label": "等宽字体",
+     "type": "font",
+     "defaultValue": "JetBrains Mono"
+    }
+   ]
+  },
+  {
+   "no": 108,
+   "name": "时间轴三点亮",
+   "template": "动效库 · 时间轴三点亮",
+   "file": "components/108-时间轴三点亮.jsx",
+   "category": "流程因果",
+   "orientation": "竖屏视频用的贴片 960×584（不是整屏）",
+   "width": 960,
+   "height": 584,
+   "durationSeconds": 4.5,
+   "durationMicroseconds": 4500000,
+   "folder": "Assets/口播动效库-开源精选/流程因果",
+   "when": "轴擦出，N 个日期节点依次点亮，最后一个放大强调：早就有、这次才正式推",
+   "notWhen": "不是时间线叙事；节点超过 4 个",
+   "exampleLine": "三月有预览，六月有测试，这次才正式发布。",
+   "properties": [
+    {
+     "key": "points",
+     "label": "节点（日期|说明;…）",
+     "defaultValue": "8/13|开源发布;9/29|能对话写插件 挂实验标签;11/02|官号首发 推给普通人",
+     "type": "text"
+    },
+    {
+     "key": "at",
+     "label": "各节点点亮秒（|分隔）",
+     "defaultValue": "0.3|1.2|2.4",
+     "type": "text"
+    },
+    {
+     "key": "accent",
+     "label": "强调色",
+     "defaultValue": "#D97757",
+     "type": "color"
+    },
+    {
+     "key": "ink",
+     "label": "墨色",
+     "defaultValue": "#1A1814",
+     "type": "color"
+    },
+    {
+     "key": "paper",
+     "label": "底色",
+     "defaultValue": "#ECE8DE",
+     "type": "color"
+    },
+    {
+     "key": "cjkFont",
+     "label": "中文字体",
+     "defaultValue": "Noto Sans SC",
+     "type": "font"
+    },
+    {
+     "key": "monoFont",
+     "label": "等宽字体",
+     "defaultValue": "JetBrains Mono",
+     "type": "font"
+    }
+   ]
+  },
+  {
+   "no": 109,
+   "name": "流水线打勾",
+   "template": "动效库 · 流水线打勾",
+   "file": "components/109-流水线打勾.jsx",
+   "category": "流程因果",
+   "orientation": "竖屏视频用的贴片 960×584（不是整屏）",
+   "width": 960,
+   "height": 584,
+   "durationSeconds": 4.5,
+   "durationMicroseconds": 4500000,
+   "folder": "Assets/口播动效库-开源精选/流程因果",
+   "when": "N 格步骤横排依次点亮画勾，下方进度条和计数滚到真实值：Agent 自己干了哪几步",
+   "notWhen": "步骤不是自动完成的；超过 8 格",
+   "exampleLine": "它自己读文件、改代码、跑测试，一共六步。",
+   "properties": [
+    {
+     "key": "title",
+     "label": "标题",
+     "defaultValue": "它自己干的活 · 第 1 轮",
+     "type": "text"
+    },
+    {
+     "key": "steps",
+     "label": "步骤（|分隔）",
+     "defaultValue": "读源码|写插件|装上|自检",
+     "type": "text"
+    },
+    {
+     "key": "at",
+     "label": "各步打勾秒",
+     "defaultValue": "0.3|1.6|2.6|3.6",
+     "type": "text"
+    },
+    {
+     "key": "count",
+     "label": "计数终值",
+     "defaultValue": 62,
+     "min": 0,
+     "max": 100000,
+     "step": 1,
+     "type": "number"
+    },
+    {
+     "key": "countUnit",
+     "label": "计数单位",
+     "defaultValue": "步",
+     "type": "text"
+    },
+    {
+     "key": "note",
+     "label": "计数旁小字",
+     "defaultValue": "693 万 token · 16 分钟",
+     "type": "text"
+    },
+    {
+     "key": "accent",
+     "label": "强调色",
+     "defaultValue": "#D97757",
+     "type": "color"
+    },
+    {
+     "key": "ink",
+     "label": "墨色",
+     "defaultValue": "#1A1814",
+     "type": "color"
+    },
+    {
+     "key": "paper",
+     "label": "底色",
+     "defaultValue": "#ECE8DE",
+     "type": "color"
+    },
+    {
+     "key": "cjkFont",
+     "label": "中文字体",
+     "defaultValue": "Noto Sans SC",
+     "type": "font"
+    },
+    {
+     "key": "monoFont",
+     "label": "等宽字体",
+     "defaultValue": "JetBrains Mono",
+     "type": "font"
+    }
+   ]
+  },
+  {
+   "no": 120,
+   "name": "加速清单",
+   "template": "动效库 · 加速清单",
+   "file": "components/120-加速清单.jsx",
+   "category": "列举N条",
+   "orientation": "横屏 16:9",
+   "width": 3840,
+   "height": 2160,
+   "durationSeconds": 6.0,
+   "durationMicroseconds": 6000000,
+   "folder": "Assets/口播动效库-开源精选/列举N条",
+   "when": "一长串小事越滚越快，最后归成一句。只改文字就能用",
+   "notWhen": "少于 5 项",
+   "exampleLine": "查快递、订会议室、写请假条，一个窗口搞定",
+   "properties": [
+    {
+     "key": "items",
+     "label": "条目，| 分隔，6–14 条",
+     "defaultValue": "写口播稿|剪停顿|加字幕|做封面|查资料|整理表格|回复邮件|写周报|订行程|改简历|做课件|算预算",
+     "type": "text"
+    },
+    {
+     "key": "final",
+     "label": "最后落下来的大字",
+     "defaultValue": "*全都能干*",
+     "type": "text"
+    },
+    {
+     "key": "slow",
+     "label": "前几条慢慢过（1–4）",
+     "defaultValue": 3,
+     "type": "number"
+    },
+    {
+     "key": "times",
+     "label": "前几条到中间的时刻 + 大字的时刻（秒；空 = 自动）",
+     "defaultValue": "",
+     "type": "text"
+    },
+    {
+     "key": "bg",
+     "label": "底：paper 纸色 / none 透明",
+     "defaultValue": "paper",
+     "type": "text"
+    },
+    {
+     "key": "accent",
+     "label": "强调色",
+     "defaultValue": "#D97757",
+     "type": "color"
+    },
+    {
+     "key": "zoom",
+     "label": "整体缩放",
+     "defaultValue": 1,
+     "type": "number"
+    },
+    {
+     "key": "dx",
+     "label": "左右挪（px）",
+     "defaultValue": 0,
+     "type": "number"
+    },
+    {
+     "key": "dy",
+     "label": "上下挪（px）",
+     "defaultValue": 0,
+     "type": "number"
+    },
+    {
+     "key": "fontBody",
+     "label": "正文字体",
+     "defaultValue": "Noto Sans SC",
+     "type": "font"
+    },
+    {
+     "key": "preloadFont2",
+     "label": "衬线字体",
+     "type": "font",
+     "defaultValue": "Noto Serif SC"
+    },
+    {
+     "key": "preloadFont3",
+     "label": "等宽字体",
+     "type": "font",
+     "defaultValue": "JetBrains Mono"
+    }
+   ]
+  },
+  {
+   "no": 125,
+   "name": "汇聚收纳",
+   "template": "动效库 · 汇聚收纳",
+   "file": "components/125-汇聚收纳.jsx",
+   "category": "列举N条",
+   "orientation": "横屏 16:9",
+   "width": 1920,
+   "height": 1080,
+   "durationSeconds": 4.5,
+   "durationMicroseconds": 4500000,
+   "folder": "Assets/口播动效库-开源精选/列举N条",
+   "when": "讲「这些东西最后都收进一个地方」：来源卡急停进场，正在飞的那张变橙沿曲线飞进容器、计数滚一格，收完容器让位、结论升起 + 快推",
+   "notWhen": "同一片用第 3 次以上（用户已嫌重复）；画面偏小偏左上，要放大先调 props",
+   "exampleLine": "这些零散的笔记、网页、聊天记录，最后都收进同一个知识库。",
+   "properties": [
+    {
+     "key": "mode",
+     "label": "converge（多个来源收进一个容器）/ relay（光点一棒接一棒）",
+     "defaultValue": "converge",
+     "type": "text"
+    },
+    {
+     "key": "items",
+     "label": "来源 / 节点名（用 | 分隔；converge 4–8 个，relay 3–5 个）",
+     "defaultValue": "X 推文|小红书笔记|YouTube|B站|播客|论文",
+     "type": "text"
+    },
+    {
+     "key": "target",
+     "label": "容器名（converge）",
+     "defaultValue": "我的知识库",
+     "type": "text"
+    },
+    {
+     "key": "unit",
+     "label": "计数单位（converge）",
+     "defaultValue": "条",
+     "type": "text"
+    },
+    {
+     "key": "conclusion",
+     "label": "最后一句结论（*词* 垫厚橙底反白；≤14 个字）",
+     "defaultValue": "刷到的好东西，*一处*全找到",
+     "type": "text"
+    },
+    {
+     "key": "icons",
+     "label": "relay 节点图标（| 分隔：radar idea doc edit video folder chat search check send play bolt）",
+     "defaultValue": "radar|idea|edit|video",
+     "type": "text"
+    },
+    {
+     "key": "at",
+     "label": "开始的时刻（秒；来源卡 / 节点开始飞进来）",
+     "defaultValue": 0.2,
+     "type": "number"
+    },
+    {
+     "key": "flyAt",
+     "label": "converge：第一个来源起飞的时刻（秒；空 = 开始后 1.7 秒）",
+     "defaultValue": "",
+     "type": "text"
+    },
+    {
+     "key": "enterGap",
+     "label": "converge：来源卡一张接一张进场的间隔（秒；口播在念这几项时拉开到 0.3–0.5，让每张卡都是一个节拍，别排好了干等）",
+     "defaultValue": 0.25,
+     "type": "number"
+    },
+    {
+     "key": "gap",
+     "label": "converge：相邻来源起飞间隔（秒）",
+     "defaultValue": 0.38,
+     "type": "number"
+    },
+    {
+     "key": "fly",
+     "label": "飞一趟多久（秒；converge 默认 1.2，relay 每一棒默认 0.95）",
+     "defaultValue": "",
+     "type": "text"
+    },
+    {
+     "key": "times",
+     "label": "converge：每个来源起飞时刻；relay：第 2、3… 个节点点亮时刻（秒，逗号分隔；空 = 自动错峰）",
+     "defaultValue": "",
+     "type": "text"
+    },
+    {
+     "key": "concAt",
+     "label": "结论升起的时刻（秒；空 = 收完 / 接力完后自动）",
+     "defaultValue": "",
+     "type": "text"
+    },
+    {
+     "key": "recallAt",
+     "label": "converge：口播回头点这几项的时刻（秒；收完后右栏各行依次亮一下；空 = 不亮）",
+     "defaultValue": "",
+     "type": "text"
+    },
+    {
+     "key": "concSize",
+     "label": "结论字号（px，副句 ≥56；默认 72）",
+     "defaultValue": 72,
+     "type": "number"
+    },
+    {
+     "key": "centerX",
+     "label": "整组内容中心 x（1920 画布；右下小窗在时 760，收了脸可以填 960）",
+     "defaultValue": 760,
+     "type": "number"
+    },
+    {
+     "key": "endZoom",
+     "label": "converge：结论出来时镜头快推到结果上的倍数（0.45 秒 push；1 = 不推）",
+     "defaultValue": 1.2,
+     "type": "number"
+    },
+    {
+     "key": "paper",
+     "label": "纸底颜色（和这期其他动画的底一样）",
+     "defaultValue": "#ECE8DE",
+     "type": "text"
+    },
+    {
+     "key": "bg",
+     "label": "底 paper（纸底点阵）/ none（透明叠在画面上）",
+     "defaultValue": "paper",
+     "type": "text"
+    },
+    {
+     "key": "previewBg",
+     "label": "（只给本地预览用）背景图",
+     "defaultValue": "",
+     "type": "text"
+    },
+    {
+     "key": "preloadFont1",
+     "label": "正文字体",
+     "type": "font",
+     "defaultValue": "Noto Sans SC"
+    }
+   ]
+  },
+  {
+   "no": 127,
+   "name": "滚轮选词",
+   "template": "动效库 · 滚轮选词",
+   "file": "components/127-滚轮选词.jsx",
+   "category": "列举N条",
+   "orientation": "横屏 16:9",
+   "width": 3840,
+   "height": 2160,
+   "durationSeconds": 5.0,
+   "durationMicroseconds": 5000000,
+   "folder": "Assets/口播动效库-开源精选/列举N条",
+   "when": "一句话句干不动，词位滚动停在最后那个。只改文字就能用",
+   "notWhen": "词超过 5 个；每个词要展开讲",
+   "exampleLine": "最该先学会的，是提要求",
+   "properties": [
+    {
+     "key": "before",
+     "label": "前半句",
+     "defaultValue": "让 AI 帮你",
+     "type": "text"
+    },
+    {
+     "key": "words",
+     "label": "滚动的词，| 分隔，3–8 个，停在最后一个",
+     "defaultValue": "写周报|做表格|改简历|订行程|剪视频",
+     "type": "text"
+    },
+    {
+     "key": "after",
+     "label": "后半句（空 = 不要）",
+     "defaultValue": "",
+     "type": "text"
+    },
+    {
+     "key": "times",
+     "label": "每个词到位的时刻（秒；空 = 越滚越慢自动排）",
+     "defaultValue": "",
+     "type": "text"
+    },
+    {
+     "key": "bg",
+     "label": "底：paper 纸色 / none 透明",
+     "defaultValue": "paper",
+     "type": "text"
+    },
+    {
+     "key": "accent",
+     "label": "强调色",
+     "defaultValue": "#D97757",
+     "type": "color"
+    },
+    {
+     "key": "zoom",
+     "label": "整体缩放",
+     "defaultValue": 1,
+     "type": "number"
+    },
+    {
+     "key": "dx",
+     "label": "左右挪（px）",
+     "defaultValue": 0,
+     "type": "number"
+    },
+    {
+     "key": "dy",
+     "label": "上下挪（px）",
+     "defaultValue": 0,
+     "type": "number"
+    },
+    {
+     "key": "fontBody",
+     "label": "正文字体",
+     "defaultValue": "Noto Sans SC",
+     "type": "font"
+    },
+    {
+     "key": "preloadFont2",
+     "label": "衬线字体",
+     "type": "font",
+     "defaultValue": "Noto Serif SC"
+    },
+    {
+     "key": "preloadFont3",
+     "label": "等宽字体",
+     "type": "font",
+     "defaultValue": "JetBrains Mono"
+    }
+   ]
+  },
+  {
+   "no": 133,
+   "name": "四步常驻标题",
+   "template": "动效库 · 四步常驻标题",
+   "file": "components/133-四步常驻标题.jsx",
+   "category": "列举N条",
+   "orientation": "竖屏视频用的贴片 1080×960（不是整屏）",
+   "width": 1080,
+   "height": 960,
+   "durationSeconds": 5,
+   "durationMicroseconds": 5000000,
+   "folder": "Assets/口播动效库-开源精选/列举N条",
+   "when": "步骤类段落的常驻小标题：按 times 逐步长出新行，高亮条下移到当前步，已过步变灰打勾",
+   "notWhen": "步骤数不是 4 左右（高 = 86+n×64 要重算）；非步骤讲解段",
+   "exampleLine": "第一步，先开权限。第二步，选目录。",
+   "properties": [
+    {
+     "key": "title",
+     "label": "title",
+     "type": "text",
+     "defaultValue": "做一条视频的四步"
+    },
+    {
+     "key": "steps",
+     "label": "steps",
+     "type": "text",
+     "defaultValue": "选题|写稿|录制|剪辑"
+    },
+    {
+     "key": "times",
+     "label": "times",
+     "type": "text",
+     "defaultValue": "0.3|1.2|2.1|3.0"
+    },
+    {
+     "key": "ink",
+     "label": "ink",
+     "type": "color",
+     "defaultValue": "#1A1814"
+    },
+    {
+     "key": "accent",
+     "label": "accent",
+     "type": "color",
+     "defaultValue": "#D97757"
+    },
+    {
+     "key": "cardBg",
+     "label": "cardBg",
+     "type": "color",
+     "defaultValue": "#FFFDF8"
+    },
+    {
+     "key": "cjkFont",
+     "label": "cjkFont",
+     "type": "font",
+     "defaultValue": "Noto Sans SC"
+    },
+    {
+     "key": "monoFont",
+     "label": "monoFont",
+     "type": "font",
+     "defaultValue": "JetBrains Mono"
+    }
+   ]
+  },
+  {
+   "no": 152,
+   "name": "折线读数",
+   "template": "动效库 · 折线读数",
+   "file": "components/152-折线读数.jsx",
+   "category": "数字变化",
+   "orientation": "横屏 16:9",
+   "width": 3840,
+   "height": 2160,
+   "durationSeconds": 6.0,
+   "durationMicroseconds": 6000000,
+   "folder": "Assets/口播动效库-开源精选/数字变化",
+   "when": "一段涨跌里点出拐点那天。只改文字就能用",
+   "notWhen": "数据少于 4 个点",
+   "exampleLine": "换了封面那天，直接涨上去了",
+   "properties": [
+    {
+     "key": "data",
+     "label": "数据，逗号分隔，4–30 个",
+     "defaultValue": "120,180,160,240,210,320,300,410,380,520,2600,3100,2900,3400",
+     "type": "text"
+    },
+    {
+     "key": "labels",
+     "label": "横轴文字，| 分隔（首、中、尾就行）",
+     "defaultValue": "10 月|11 月|12 月",
+     "type": "text"
+    },
+    {
+     "key": "title",
+     "label": "上面那句（空 = 不要）",
+     "defaultValue": "播放量，*拐点在这天*",
+     "type": "text"
+    },
+    {
+     "key": "point",
+     "label": "停在第几个点（0 = 涨得最猛的那个）",
+     "defaultValue": 0,
+     "type": "number"
+    },
+    {
+     "key": "tip",
+     "label": "数字卡里的小字",
+     "defaultValue": "换了封面",
+     "type": "text"
+    },
+    {
+     "key": "unit",
+     "label": "数字单位",
+     "defaultValue": "",
+     "type": "text"
+    },
+    {
+     "key": "times",
+     "label": "画线 / 推近 的时刻（秒；空 = 自动）",
+     "defaultValue": "",
+     "type": "text"
+    },
+    {
+     "key": "bg",
+     "label": "底：paper 纸色 / none 透明",
+     "defaultValue": "paper",
+     "type": "text"
+    },
+    {
+     "key": "accent",
+     "label": "强调色",
+     "defaultValue": "#D97757",
+     "type": "color"
+    },
+    {
+     "key": "zoom",
+     "label": "整体缩放",
+     "defaultValue": 1,
+     "type": "number"
+    },
+    {
+     "key": "dx",
+     "label": "左右挪（px）",
+     "defaultValue": 0,
+     "type": "number"
+    },
+    {
+     "key": "dy",
+     "label": "上下挪（px）",
+     "defaultValue": 0,
+     "type": "number"
+    },
+    {
+     "key": "fontBody",
+     "label": "正文字体",
+     "defaultValue": "Noto Sans SC",
+     "type": "font"
+    },
+    {
+     "key": "preloadFont2",
+     "label": "衬线字体",
+     "type": "font",
+     "defaultValue": "Noto Serif SC"
+    },
+    {
+     "key": "preloadFont3",
+     "label": "等宽字体",
+     "type": "font",
+     "defaultValue": "JetBrains Mono"
+    }
+   ]
+  },
+  {
+   "no": 156,
+   "name": "方块塔",
+   "template": "动效库 · 方块塔",
+   "file": "components/156-方块塔.jsx",
+   "category": "数字变化",
+   "orientation": "横屏 16:9",
+   "width": 3840,
+   "height": 2160,
+   "durationSeconds": 5.0,
+   "durationMicroseconds": 5000000,
+   "folder": "Assets/口播动效库-开源精选/数字变化",
+   "when": "几项时间 / 数量比高矮，最高那根点橙。只改文字就能用",
+   "notWhen": "各项相差几百倍；超过 6 项",
+   "exampleLine": "剪辑花的时间比别的加起来还多",
+   "properties": [
+    {
+     "key": "items",
+     "label": "项目，| 分隔，2–5 个；「名字：数字」",
+     "defaultValue": "手动剪：180|模板剪：75|AI 剪：25",
+     "type": "text"
+    },
+    {
+     "key": "unit",
+     "label": "数字单位",
+     "defaultValue": "分钟",
+     "type": "text"
+    },
+    {
+     "key": "title",
+     "label": "上面那句（空 = 不要）",
+     "defaultValue": "一条视频要花 *多久*",
+     "type": "text"
+    },
+    {
+     "key": "focus",
+     "label": "点亮第几个（0 = 最后一个）",
+     "defaultValue": 0,
+     "type": "number"
+    },
+    {
+     "key": "times",
+     "label": "每摞开始的时刻（秒；空 = 自动）",
+     "defaultValue": "",
+     "type": "text"
+    },
+    {
+     "key": "bg",
+     "label": "底：paper 纸色 / none 透明",
+     "defaultValue": "paper",
+     "type": "text"
+    },
+    {
+     "key": "accent",
+     "label": "强调色",
+     "defaultValue": "#D97757",
+     "type": "color"
+    },
+    {
+     "key": "zoom",
+     "label": "整体缩放",
+     "defaultValue": 1,
+     "type": "number"
+    },
+    {
+     "key": "dx",
+     "label": "左右挪（px）",
+     "defaultValue": 0,
+     "type": "number"
+    },
+    {
+     "key": "dy",
+     "label": "上下挪（px）",
+     "defaultValue": 0,
+     "type": "number"
+    },
+    {
+     "key": "fontBody",
+     "label": "正文字体",
+     "defaultValue": "Noto Sans SC",
+     "type": "font"
+    },
+    {
+     "key": "preloadFont2",
+     "label": "衬线字体",
+     "type": "font",
+     "defaultValue": "Noto Serif SC"
+    },
+    {
+     "key": "preloadFont3",
+     "label": "等宽字体",
+     "type": "font",
+     "defaultValue": "JetBrains Mono"
+    }
+   ]
+  },
+  {
+   "no": 160,
+   "name": "点阵计数",
+   "template": "动效库 · 点阵计数",
+   "file": "components/160-点阵计数.jsx",
+   "category": "数字变化",
+   "orientation": "横屏 16:9",
+   "width": 3840,
+   "height": 2160,
+   "durationSeconds": 5.0,
+   "durationMicroseconds": 5000000,
+   "folder": "Assets/口播动效库-开源精选/数字变化",
+   "when": "数量从少到多铺满一屏，体会「有多多」。只改文字就能用",
+   "notWhen": "数量小于几十",
+   "exampleLine": "九个月，从零到一万",
+   "properties": [
+    {
+     "key": "from",
+     "label": "起点数字",
+     "defaultValue": 1,
+     "type": "number"
+    },
+    {
+     "key": "to",
+     "label": "终点数字",
+     "defaultValue": 12000,
+     "type": "number"
+    },
+    {
+     "key": "unit",
+     "label": "数字后面的单位",
+     "defaultValue": "人",
+     "type": "text"
+    },
+    {
+     "key": "label",
+     "label": "数字上面一句",
+     "defaultValue": "现在在用的",
+     "type": "text"
+    },
+    {
+     "key": "steps",
+     "label": "跳几次（3–6）",
+     "defaultValue": 4,
+     "type": "number"
+    },
+    {
+     "key": "times",
+     "label": "每次跳的时刻（秒；空 = 自动）",
+     "defaultValue": "",
+     "type": "text"
+    },
+    {
+     "key": "bg",
+     "label": "底：paper 纸色 / none 透明",
+     "defaultValue": "paper",
+     "type": "text"
+    },
+    {
+     "key": "accent",
+     "label": "强调色",
+     "defaultValue": "#D97757",
+     "type": "color"
+    },
+    {
+     "key": "zoom",
+     "label": "整体缩放",
+     "defaultValue": 1,
+     "type": "number"
+    },
+    {
+     "key": "dx",
+     "label": "左右挪（px）",
+     "defaultValue": 0,
+     "type": "number"
+    },
+    {
+     "key": "dy",
+     "label": "上下挪（px）",
+     "defaultValue": 0,
+     "type": "number"
+    },
+    {
+     "key": "fontBody",
+     "label": "正文字体",
+     "defaultValue": "Noto Sans SC",
+     "type": "font"
+    },
+    {
+     "key": "preloadFont2",
+     "label": "衬线字体",
+     "type": "font",
+     "defaultValue": "Noto Serif SC"
+    },
+    {
+     "key": "preloadFont3",
+     "label": "等宽字体",
+     "type": "font",
+     "defaultValue": "JetBrains Mono"
+    }
+   ]
+  },
+  {
+   "no": 165,
+   "name": "三数字滚动",
+   "template": "动效库 · 三数字滚动",
+   "file": "components/165-三数字滚动.jsx",
+   "category": "数字变化",
+   "orientation": "竖屏视频用的贴片 960×584（不是整屏）",
+   "width": 960,
+   "height": 584,
+   "durationSeconds": 4.5,
+   "durationMicroseconds": 4500000,
+   "folder": "Assets/口播动效库-开源精选/数字变化",
+   "when": "几个大号数字依次从 0 滚到真实值（可带小数）+ 一枚参照物胶囊",
+   "notWhen": "只有一个数字；数字不是真实值",
+   "exampleLine": "三个数字：一百二十毫秒，一点五秒，三十七个。",
+   "properties": [
+    {
+     "key": "items",
+     "label": "数字（值|单位;…）",
+     "defaultValue": "2|轮;26|分钟;1.23|元",
+     "type": "text"
+    },
+    {
+     "key": "at",
+     "label": "各数字开始秒",
+     "defaultValue": "0.2|0.9|1.8",
+     "type": "text"
+    },
+    {
+     "key": "refText",
+     "label": "参照物",
+     "defaultValue": "一瓶矿泉水的钱",
+     "type": "text"
+    },
+    {
+     "key": "refAt",
+     "label": "参照物出现秒",
+     "defaultValue": 2.8,
+     "min": 0,
+     "max": 60,
+     "step": 0.05,
+     "type": "number"
+    },
+    {
+     "key": "accent",
+     "label": "强调色",
+     "defaultValue": "#D97757",
+     "type": "color"
+    },
+    {
+     "key": "ink",
+     "label": "墨色",
+     "defaultValue": "#1A1814",
+     "type": "color"
+    },
+    {
+     "key": "paper",
+     "label": "底色",
+     "defaultValue": "#ECE8DE",
+     "type": "color"
+    },
+    {
+     "key": "cjkFont",
+     "label": "中文字体",
+     "defaultValue": "Noto Sans SC",
+     "type": "font"
+    },
+    {
+     "key": "monoFont",
+     "label": "等宽字体",
+     "defaultValue": "JetBrains Mono",
+     "type": "font"
+    }
+   ]
+  },
+  {
+   "no": 176,
+   "name": "成绩单预告揭晓",
+   "template": "动效库 · 成绩单预告揭晓",
+   "file": "components/176-成绩单预告揭晓.jsx",
+   "category": "数字变化",
+   "orientation": "竖屏视频用的贴片 1080×960（不是整屏）",
+   "width": 1080,
+   "height": 960,
+   "durationSeconds": 4.5,
+   "durationMicroseconds": 4500000,
+   "folder": "Assets/口播动效库-开源精选/数字变化",
+   "when": "前面 reveal=false 模糊预告，后面 reveal=true 展开成完整成绩单，数字滚动",
+   "notWhen": "前后没有「先卖关子再揭晓」的叙事结构",
+   "exampleLine": "先别急，成绩单我放在后面。……好，现在翻开：七十三分。",
+   "properties": [
+    {
+     "key": "theme",
+     "label": "主题",
+     "type": "select",
+     "defaultValue": "paper",
+     "options": [
+      {
+       "label": "纸色（默认）",
+       "value": "paper"
+      },
+      {
+       "label": "暗色（Matt式）",
+       "value": "night"
+      }
+     ]
+    },
+    {
+     "key": "accentColor",
+     "label": "强调色",
+     "type": "color",
+     "defaultValue": "#D97757"
+    },
+    {
+     "key": "reveal",
+     "label": "揭晓版（关=模糊预告）",
+     "type": "boolean",
+     "defaultValue": true
+    },
+    {
+     "key": "kicker",
+     "label": "小标",
+     "type": "text",
+     "defaultValue": "对答案 · 官方源码"
+    },
+    {
+     "key": "bigValue",
+     "label": "大数字",
+     "type": "number",
+     "defaultValue": 24,
+     "min": 0,
+     "max": 100000,
+     "step": 1
+    },
+    {
+     "key": "bigOf",
+     "label": "大数字后缀",
+     "type": "text",
+     "defaultValue": "/ 30"
+    },
+    {
+     "key": "bigLabel",
+     "label": "大数字说明",
+     "type": "text",
+     "defaultValue": "个功能跟原版一样"
+    },
+    {
+     "key": "teaseText",
+     "label": "预告标签",
+     "type": "text",
+     "defaultValue": "结果最后揭晓"
+    },
+    {
+     "key": "row1Label",
+     "label": "行1名",
+     "type": "text",
+     "defaultValue": "跟原版一样"
+    },
+    {
+     "key": "row1Value",
+     "label": "行1值",
+     "type": "text",
+     "defaultValue": "24 项"
+    },
+    {
+     "key": "row1At",
+     "label": "行1出现秒",
+     "type": "number",
+     "defaultValue": 0.7,
+     "min": 0,
+     "max": 60,
+     "step": 0.1
+    },
+    {
+     "key": "row2Label",
+     "label": "行2名",
+     "type": "text",
+     "defaultValue": "部分一样"
+    },
+    {
+     "key": "row2Value",
+     "label": "行2值",
+     "type": "text",
+     "defaultValue": "6 项"
+    },
+    {
+     "key": "row2At",
+     "label": "行2出现秒",
+     "type": "number",
+     "defaultValue": 1.1,
+     "min": 0,
+     "max": 60,
+     "step": 0.1
+    },
+    {
+     "key": "row3Label",
+     "label": "行3名",
+     "type": "text",
+     "defaultValue": "REA 认出的现成库"
+    },
+    {
+     "key": "row3Value",
+     "label": "行3值",
+     "type": "text",
+     "defaultValue": "23 个 · 0 误报"
+    },
+    {
+     "key": "row3At",
+     "label": "行3出现秒",
+     "type": "number",
+     "defaultValue": 4.7,
+     "min": 0,
+     "max": 60,
+     "step": 0.1
+    },
+    {
+     "key": "row4Label",
+     "label": "行4名",
+     "type": "text",
+     "defaultValue": "REA 没拆出、Claude 直接写的"
+    },
+    {
+     "key": "row4Value",
+     "label": "行4值",
+     "type": "text",
+     "defaultValue": "6 项"
+    },
+    {
+     "key": "row4At",
+     "label": "行4出现秒",
+     "type": "number",
+     "defaultValue": 9.2,
+     "min": 0,
+     "max": 60,
+     "step": 0.1
+    },
+    {
+     "key": "note",
+     "label": "底部说明",
+     "type": "text",
+     "defaultValue": "撤销的写法和原版不同，只是用起来一样。只算我列的 30 项。"
+    },
+    {
+     "key": "noteAt",
+     "label": "说明出现秒",
+     "type": "number",
+     "defaultValue": 14.8,
+     "min": 0,
+     "max": 60,
+     "step": 0.1
+    },
+    {
+     "key": "openAt",
+     "label": "展开秒",
+     "type": "number",
+     "defaultValue": 0.1,
+     "min": 0,
+     "max": 60,
+     "step": 0.1
+    },
+    {
+     "key": "countAt",
+     "label": "计数开始秒",
+     "type": "number",
+     "defaultValue": 0.2,
+     "min": 0,
+     "max": 60,
+     "step": 0.1
+    },
+    {
+     "key": "countDur",
+     "label": "计数时长秒",
+     "type": "number",
+     "defaultValue": 1.2,
+     "min": 0.1,
+     "max": 10,
+     "step": 0.1
+    },
+    {
+     "key": "push",
+     "label": "慢推终点倍率",
+     "type": "number",
+     "defaultValue": 1.02,
+     "min": 1,
+     "max": 1.2,
+     "step": 0.01
+    },
+    {
+     "key": "preloadFont1",
+     "label": "正文字体",
+     "type": "font",
+     "defaultValue": "Noto Sans SC"
+    },
+    {
+     "key": "preloadFont3",
+     "label": "等宽字体",
+     "type": "font",
+     "defaultValue": "JetBrains Mono"
+    },
+    {
+     "key": "preloadFont4",
+     "label": "数字字体",
+     "type": "font",
+     "defaultValue": "Archivo Black"
+    }
+   ]
+  },
+  {
+   "no": 196,
+   "name": "两句话对比",
+   "template": "动效库 · 两句话对比",
+   "file": "components/196-两句话对比.jsx",
+   "category": "二元对比",
+   "orientation": "竖屏视频用的贴片 960×584（不是整屏）",
+   "width": 960,
+   "height": 584,
+   "durationSeconds": 4.5,
+   "durationMicroseconds": 4500000,
+   "folder": "Assets/口播动效库-开源精选/二元对比",
+   "when": "笼统那句划掉打叉，具体那句带勾亮起：要这样说，不要那样说",
+   "notWhen": "两句话不是同一件事的好坏对照",
+   "exampleLine": "别说「帮我优化一下」，要说「把首屏加载降到两秒」。",
+   "properties": [
+    {
+     "key": "title",
+     "label": "标题",
+     "defaultValue": "第二句怎么说",
+     "type": "text"
+    },
+    {
+     "key": "bad",
+     "label": "笼统的话",
+     "defaultValue": "这个不好看",
+     "type": "text"
+    },
+    {
+     "key": "good",
+     "label": "具体的话",
+     "defaultValue": "背景铺满纹理，每套换字体",
+     "type": "text"
+    },
+    {
+     "key": "badAt",
+     "label": "划掉秒",
+     "defaultValue": 0.8,
+     "min": 0,
+     "max": 60,
+     "step": 0.05,
+     "type": "number"
+    },
+    {
+     "key": "goodAt",
+     "label": "亮起秒",
+     "defaultValue": 2.4,
+     "min": 0,
+     "max": 60,
+     "step": 0.05,
+     "type": "number"
+    },
+    {
+     "key": "accent",
+     "label": "强调色",
+     "defaultValue": "#D97757",
+     "type": "color"
+    },
+    {
+     "key": "ink",
+     "label": "墨色",
+     "defaultValue": "#1A1814",
+     "type": "color"
+    },
+    {
+     "key": "paper",
+     "label": "底色",
+     "defaultValue": "#ECE8DE",
+     "type": "color"
+    },
+    {
+     "key": "cjkFont",
+     "label": "中文字体",
+     "defaultValue": "Noto Sans SC",
+     "type": "font"
+    },
+    {
+     "key": "monoFont",
+     "label": "等宽字体",
+     "defaultValue": "JetBrains Mono",
+     "type": "font"
+    }
+   ]
+  },
+  {
+   "no": 197,
+   "name": "两条跑道时长对比",
+   "template": "动效库 · 两条跑道时长对比",
+   "file": "components/197-两条跑道时长对比.jsx",
+   "category": "二元对比",
+   "orientation": "竖屏视频用的贴片 1080×600（不是整屏）",
+   "width": 1080,
+   "height": 600,
+   "durationSeconds": 5.77,
+   "durationMicroseconds": 5770000,
+   "folder": "Assets/口播动效库-开源精选/二元对比",
+   "when": "两条按小时分格的跑道，上面满格，下面只灌一小段停住；markHours 支持小数",
+   "notWhen": "两边不是同一单位的时长",
+   "exampleLine": "他做了八个小时，我用了不到两个小时。",
+   "properties": [
+    {
+     "key": "lane1Name",
+     "label": "上条名字",
+     "defaultValue": "黑客松冠军",
+     "type": "text"
+    },
+    {
+     "key": "lane1Num",
+     "label": "上条数字",
+     "defaultValue": "8",
+     "type": "text"
+    },
+    {
+     "key": "lane1Unit",
+     "label": "上条单位",
+     "defaultValue": "小时",
+     "type": "text"
+    },
+    {
+     "key": "lane2Name",
+     "label": "下条名字",
+     "defaultValue": "我",
+     "type": "text"
+    },
+    {
+     "key": "lane2Pre",
+     "label": "下条数字前缀",
+     "defaultValue": "不到",
+     "type": "text"
+    },
+    {
+     "key": "lane2Num",
+     "label": "下条数字",
+     "defaultValue": "2",
+     "type": "text"
+    },
+    {
+     "key": "lane2Unit",
+     "label": "下条单位",
+     "defaultValue": "小时",
+     "type": "text"
+    },
+    {
+     "key": "hours",
+     "label": "总格数（小时）",
+     "defaultValue": 8,
+     "min": 2,
+     "max": 24,
+     "step": 1,
+     "type": "number"
+    },
+    {
+     "key": "myHours",
+     "label": "下条灌到几格（可小数）",
+     "defaultValue": 1.8,
+     "min": 0,
+     "max": 24,
+     "step": 0.05,
+     "type": "number"
+    },
+    {
+     "key": "markHours",
+     "label": "高亮刻度（小时，可小数；整数标在格缝，小数标在格内）",
+     "defaultValue": 2,
+     "min": 0,
+     "max": 24,
+     "step": 0.01,
+     "type": "number"
+    },
+    {
+     "key": "growAt",
+     "label": "下条开始灌秒",
+     "defaultValue": 2.8,
+     "min": 0,
+     "max": 20,
+     "step": 0.05,
+     "type": "number"
+    },
+    {
+     "key": "panelOpacity",
+     "label": "面板不透明度",
+     "defaultValue": 0.97,
+     "min": 0.9,
+     "max": 1,
+     "step": 0.01,
+     "type": "number"
+    },
+    {
+     "key": "paper",
+     "label": "纸色",
+     "defaultValue": "#ECE8DE",
+     "type": "color"
+    },
+    {
+     "key": "card",
+     "label": "卡片色",
+     "defaultValue": "#FFFDF8",
+     "type": "color"
+    },
+    {
+     "key": "ink",
+     "label": "墨色",
+     "defaultValue": "#1A1814",
+     "type": "color"
+    },
+    {
+     "key": "accent",
+     "label": "强调色",
+     "defaultValue": "#D97757",
+     "type": "color"
+    },
+    {
+     "key": "muted",
+     "label": "辅助灰",
+     "defaultValue": "#8A8178",
+     "type": "color"
+    },
+    {
+     "key": "cjkFont",
+     "label": "中文字体",
+     "defaultValue": "Noto Sans SC",
+     "type": "font"
+    },
+    {
+     "key": "numFont",
+     "label": "数字字体",
+     "defaultValue": "Archivo Black",
+     "type": "font"
+    },
+    {
+     "key": "monoFont",
+     "label": "等宽字体",
+     "defaultValue": "JetBrains Mono",
+     "type": "font"
+    }
+   ]
+  },
+  {
+   "no": 223,
+   "name": "句子带出处",
+   "template": "动效库 · 句子带出处",
+   "file": "components/223-句子带出处.jsx",
+   "category": "引用原文",
+   "orientation": "横屏 16:9",
+   "width": 3840,
+   "height": 2160,
+   "durationSeconds": 5.0,
+   "durationMicroseconds": 5000000,
+   "folder": "Assets/口播动效库-开源精选/引用原文",
+   "when": "一句判断后面点出来源。只改文字就能用",
+   "notWhen": "没有真来源时绝对不用",
+   "exampleLine": "这个数是年报里的，第十四页",
+   "properties": [
+    {
+     "key": "text",
+     "label": "句子，1–3 行用 | 分开；标出处的词用 * 包",
+     "defaultValue": "过去一年|*短视频的平均时长*|反而变长了",
+     "type": "text"
+    },
+    {
+     "key": "src",
+     "label": "出处卡标题",
+     "defaultValue": "行业年报",
+     "type": "text"
+    },
+    {
+     "key": "quote",
+     "label": "出处卡里的一句",
+     "defaultValue": "第 14 页，表 3",
+     "type": "text"
+    },
+    {
+     "key": "num",
+     "label": "角标数字",
+     "defaultValue": "1",
+     "type": "text"
+    },
+    {
+     "key": "times",
+     "label": "出角标 / 弹出处卡 的时刻（秒；空 = 自动）",
+     "defaultValue": "",
+     "type": "text"
+    },
+    {
+     "key": "bg",
+     "label": "底：paper 纸色 / none 透明",
+     "defaultValue": "paper",
+     "type": "text"
+    },
+    {
+     "key": "accent",
+     "label": "强调色",
+     "defaultValue": "#D97757",
+     "type": "color"
+    },
+    {
+     "key": "zoom",
+     "label": "整体缩放",
+     "defaultValue": 1,
+     "type": "number"
+    },
+    {
+     "key": "dx",
+     "label": "左右挪（px）",
+     "defaultValue": 0,
+     "type": "number"
+    },
+    {
+     "key": "dy",
+     "label": "上下挪（px）",
+     "defaultValue": 0,
+     "type": "number"
+    },
+    {
+     "key": "fontBody",
+     "label": "正文字体",
+     "defaultValue": "Noto Sans SC",
+     "type": "font"
+    },
+    {
+     "key": "preloadFont2",
+     "label": "衬线字体",
+     "type": "font",
+     "defaultValue": "Noto Serif SC"
+    },
+    {
+     "key": "preloadFont3",
+     "label": "等宽字体",
+     "type": "font",
+     "defaultValue": "JetBrains Mono"
+    }
+   ]
+  },
+  {
+   "no": 224,
+   "name": "圈句抬起",
+   "template": "动效库 · 圈句抬起",
+   "file": "components/224-圈句抬起.jsx",
+   "category": "引用原文",
+   "orientation": "横屏 16:9",
+   "width": 3840,
+   "height": 2160,
+   "durationSeconds": 5.5,
+   "durationMicroseconds": 5500000,
+   "folder": "Assets/口播动效库-开源精选/引用原文",
+   "when": "从一段话里圈出一句，抬到眼前。只改文字就能用",
+   "notWhen": "原话超过 5 行",
+   "exampleLine": "它会很自信地编一个不存在的来源",
+   "properties": [
+    {
+     "key": "lines",
+     "label": "这段话，| 分隔每行，4–7 行；要圈的那行用 * 包起来",
+     "defaultValue": "这三款我都试了一遍。|价格差得不多，功能也都够用。|*真正拉开差距的是改稿速度。*|同一处改动，一个要 40 秒，|一个要 5 分钟。|所以别光看出图好不好看。",
+     "type": "text"
+    },
+    {
+     "key": "who",
+     "label": "左上角写这是谁说的（空 = 不要）",
+     "defaultValue": "AI 的回答",
+     "type": "text"
+    },
+    {
+     "key": "times",
+     "label": "开始描圈 / 抬起来 的时刻（秒；空 = 自动）",
+     "defaultValue": "",
+     "type": "text"
+    },
+    {
+     "key": "bg",
+     "label": "底：paper 纸色 / none 透明",
+     "defaultValue": "paper",
+     "type": "text"
+    },
+    {
+     "key": "accent",
+     "label": "强调色",
+     "defaultValue": "#D97757",
+     "type": "color"
+    },
+    {
+     "key": "zoom",
+     "label": "整体缩放",
+     "defaultValue": 1,
+     "type": "number"
+    },
+    {
+     "key": "dx",
+     "label": "左右挪（px）",
+     "defaultValue": 0,
+     "type": "number"
+    },
+    {
+     "key": "dy",
+     "label": "上下挪（px）",
+     "defaultValue": 0,
+     "type": "number"
+    },
+    {
+     "key": "fontBody",
+     "label": "正文字体",
+     "defaultValue": "Noto Sans SC",
+     "type": "font"
+    },
+    {
+     "key": "preloadFont2",
+     "label": "衬线字体",
+     "type": "font",
+     "defaultValue": "Noto Serif SC"
+    },
+    {
+     "key": "preloadFont3",
+     "label": "等宽字体",
+     "type": "font",
+     "defaultValue": "JetBrains Mono"
+    }
+   ]
+  },
+  {
+   "no": 238,
+   "name": "章节卡",
+   "template": "动效库 · 章节卡",
+   "file": "components/238-章节卡.jsx",
+   "category": "换章",
+   "orientation": "竖屏视频用的贴片 1080×960（不是整屏）",
+   "width": 1080,
+   "height": 960,
+   "durationSeconds": 4.5,
+   "durationMicroseconds": 4500000,
+   "folder": "Assets/口播动效库-开源精选/换章",
+   "when": "大段落切换，窗口区大卡约 2.4s，编号加章名竖排",
+   "notWhen": "整片不分段；已有顶部导航够用时不重复叠",
+   "exampleLine": "第二章，权限怎么开。",
+   "properties": [
+    {
+     "key": "num",
+     "label": "编号",
+     "defaultValue": "02",
+     "type": "text"
+    },
+    {
+     "key": "title",
+     "label": "章名",
+     "defaultValue": "被拴住",
+     "type": "text"
+    },
+    {
+     "key": "kicker",
+     "label": "小标",
+     "defaultValue": "CHAPTER",
+     "type": "text"
+    },
+    {
+     "key": "panelOpacity",
+     "label": "面板不透明度",
+     "defaultValue": 0.94,
+     "min": 0.5,
+     "max": 1,
+     "step": 0.01,
+     "type": "number"
+    },
+    {
+     "key": "ink",
+     "label": "墨色",
+     "defaultValue": "#1A1814",
+     "type": "color"
+    },
+    {
+     "key": "accent",
+     "label": "强调色",
+     "defaultValue": "#D97757",
+     "type": "color"
+    },
+    {
+     "key": "paper",
+     "label": "纸色",
+     "defaultValue": "#ECE8DE",
+     "type": "color"
+    },
+    {
+     "key": "numFont",
+     "label": "数字字体",
+     "defaultValue": "Archivo Black",
+     "type": "font"
+    },
+    {
+     "key": "cjkFont",
+     "label": "中文字体",
+     "defaultValue": "Noto Sans SC",
+     "type": "font"
+    },
+    {
+     "key": "monoFont",
+     "label": "等宽字体",
+     "defaultValue": "JetBrains Mono",
+     "type": "font"
+    }
+   ]
+  },
+  {
+   "no": 241,
+   "name": "片尾 CTA",
+   "template": "动效库 · 片尾 CTA",
+   "file": "components/241-片尾-CTA.jsx",
+   "category": "片尾",
+   "orientation": "竖屏视频用的贴片 1080×130（不是整屏）",
+   "width": 1080,
+   "height": 130,
+   "durationSeconds": 4.5,
+   "durationMicroseconds": 4500000,
+   "folder": "Assets/口播动效库-开源精选/片尾",
+   "when": "片尾唯一的行动号召，橙色描边胶囊，进场后静止",
+   "notWhen": "片尾不止一个行动号召；不放字幕下面",
+   "exampleLine": "想要这份清单，评论区告诉我。",
+   "properties": [
+    {
+     "key": "text",
+     "label": "文案",
+     "defaultValue": "评论区聊：你一次最久坐了多久",
+     "type": "text"
+    },
+    {
+     "key": "ink",
+     "label": "墨色",
+     "defaultValue": "#1A1814",
+     "type": "color"
+    },
+    {
+     "key": "accent",
+     "label": "强调色",
+     "defaultValue": "#D97757",
+     "type": "color"
+    },
+    {
+     "key": "pillBg",
+     "label": "底色",
+     "defaultValue": "#FFFDF8",
+     "type": "color"
+    },
+    {
+     "key": "cjkFont",
+     "label": "中文字体",
+     "defaultValue": "Noto Sans SC",
+     "type": "font"
+    }
+   ]
+  }
+ ]
+}

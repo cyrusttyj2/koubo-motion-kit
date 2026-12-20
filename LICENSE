@@ -1,0 +1,31 @@
+口播动效库 · 开源精选 使用授权（v1，2026-12-20）
+
+Copyright (c) 2026 Cyrus 宇 / Own Game（https://owngame.org/motion/）
+
+本仓库里的组件源码（components/ 下的 .jsx）、manifest.json、预览动图和说明文档（以下统称「组件」）公开源码，
+但不是 MIT、Apache 这类开源许可。你按下面的条件免费使用。
+
+一、可以做的
+1. 在你自己的视频里使用组件，包括商用视频：商单、广告、带货、课程视频、客户委托你剪的视频都可以。
+2. 修改组件的文字、颜色、时长、代码，做成适合你自己的版本，在你自己的视频里用。
+3. 发布、出售用组件渲染出来的视频成片。成片里不需要署名；愿意的话写一句「动效来自口播动效库」我们会很感谢。
+4. 在你自己或你团队内部的电脑、ChatCut 账号里安装和保存组件。
+5. 分享本仓库的链接。
+
+二、不可以做的
+1. 转售、出租、赠送组件本身（不论改没改过），也不能把组件当作模板包、素材包、课程附赠资料的一部分发给别人。
+2. 把组件源码重新打包，放到其他网站、网盘、模板市场、GitHub 仓库或社群里分发。
+   在 GitHub 上 fork 本仓库只用于你自己使用或给本仓库提修改建议，不得把 fork 当作再分发的渠道。
+3. 把组件源码、预览动图或说明文档用于训练、微调 AI 模型，或放进任何训练数据集。
+4. 用脚本、AI 或其他方式批量复刻组件，生成同类组件再对外分发或出售。
+5. 去掉或改写本授权声明后再给别人。
+
+三、其他
+1. 组件按现状提供，不保证在每个版本的 ChatCut 或每台电脑上都能正常运行；因使用组件产生的损失，作者不承担责任。
+2. 违反「不可以做的」任何一条，本授权自动终止，你需要停止使用并删除组件；已经发布的成片不受影响。
+3. 完整版（全部组件和后续更新）是另一份付费授权，条款见购买后的组件包，不适用本文件。
+4. 想做上面没写到的用途（比如批量采购、团队授权），先联系作者：https://owngame.org/motion/
+
+Summary in English: Source-available, NOT an open-source license. Free to use and modify inside your own videos,
+including commercial videos. You may NOT resell, redistribute or repackage the components themselves, use them
+to train or fine-tune AI models, or mass-replicate them for distribution.
